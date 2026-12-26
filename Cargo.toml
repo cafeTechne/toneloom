@@ -1,0 +1,41 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/toneloom-core",
+    "crates/toneloom-cli",
+    "crates/toneloom-gui",
+    "crates/toneloom-mcp",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+authors = ["cafeTechne"]
+repository = "https://github.com/cafeTechne/to441"
+
+[workspace.dependencies]
+anyhow = "1"
+blake3 = "1"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4", features = ["derive"] }
+eframe = "0.31"
+egui = "0.31"
+egui_extras = "0.31"
+flate2 = "1"
+indicatif = "0.17"
+midly = "0.5"
+quick-xml = "0.37"
+rayon = "1"
+rfd = "0.15"
+rodio = { version = "0.20", default-features = false, features = ["symphonia-all"] }
+rubato = "0.16"
+rusqlite = { version = "0.32", features = ["bundled"] }
+rustfft = "6"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+symphonia = { version = "0.5", features = ["all"] }
+tempfile = "3"
+thiserror = "2"
+toml = "0.8"
+walkdir = "2"

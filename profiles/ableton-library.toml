@@ -1,0 +1,35 @@
+id = "ableton-library"
+name = "Ableton Live User Library (24-bit WAV)"
+category = "software"
+description = "Clean 44.1 kHz / 24-bit canonical PCM WAV optimized for Ableton Live User Library, Simpler, and Sampler with preserved loop points."
+
+[audio]
+target_sample_rate = 44100
+allowed_sample_rates = [44100, 48000, 88200, 96000]
+bit_depth = 24
+allowed_bit_depths = [16, 24]
+channel_mode = "preserve"
+dither = "none"
+remove_dc_offset = true
+trim_silence = false
+silence_threshold_db = -66.0
+fade_ms = 1.5
+normalize_mode = "peak"
+normalize_target_db = -0.5
+
+[riff]
+canonical_pcm_only = true
+strip_extra_chunks = true
+preserve_smpl_loop = true
+preserve_cue_markers = true
+
+[filesystem]
+ascii_only = false
+max_filename_len = 180
+max_path_depth = 12
+output_subdir = "Samples/Imported"
+
+[limits]
+max_file_size_mb = 2048
+max_duration_secs = 0.0
+total_ram_budget_mb = 0

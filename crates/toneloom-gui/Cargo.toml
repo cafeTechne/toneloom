@@ -1,0 +1,24 @@
+[package]
+name = "toneloom-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Native egui Studio GUI for Toneloom"
+
+[[bin]]
+name = "toneloom-gui"
+path = "src/main.rs"
+
+[features]
+default = []
+audio-preview = ["dep:rodio"]
+
+[dependencies]
+eframe.workspace = true
+egui.workspace = true
+egui_extras.workspace = true
+rfd.workspace = true
+rodio = { workspace = true, optional = true }
+toneloom-core = { path = "../toneloom-core" }

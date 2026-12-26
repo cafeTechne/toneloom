@@ -1,0 +1,35 @@
+id = "yamaha-dtx-m12"
+name = "Yamaha DTX-MULTI 12"
+category = "hardware"
+description = "Yamaha DTX-MULTI 12 percussion pad: 44.1 kHz, 16-bit canonical PCM WAV, ASCII filenames, strict 64 MB internal Flash ROM budget."
+
+[audio]
+target_sample_rate = 44100
+allowed_sample_rates = [44100]
+bit_depth = 16
+allowed_bit_depths = [16]
+channel_mode = "preserve"
+dither = "tpdf"
+remove_dc_offset = true
+trim_silence = true
+silence_threshold_db = -56.0
+fade_ms = 1.5
+normalize_mode = "peak"
+normalize_target_db = -0.5
+
+[riff]
+canonical_pcm_only = true
+strip_extra_chunks = true
+preserve_smpl_loop = false
+preserve_cue_markers = false
+
+[filesystem]
+ascii_only = true
+max_filename_len = 32
+max_path_depth = 3
+output_subdir = "DTXM12"
+
+[limits]
+max_file_size_mb = 16
+max_duration_secs = 60.0
+total_ram_budget_mb = 64

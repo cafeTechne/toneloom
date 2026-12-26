@@ -1,0 +1,35 @@
+id = "roland-mc101"
+name = "Roland MC-101 / MC-707"
+category = "hardware"
+description = "Roland ZEN-Core grooveboxes: 44.1 kHz, 16-bit canonical PCM WAV, stripped metadata chunks, ASCII filenames, 6-min stereo / 64 MB RAM awareness."
+
+[audio]
+target_sample_rate = 44100
+allowed_sample_rates = [44100]
+bit_depth = 16
+allowed_bit_depths = [16, 24]
+channel_mode = "preserve"
+dither = "tpdf"
+remove_dc_offset = true
+trim_silence = true
+silence_threshold_db = -58.0
+fade_ms = 2.0
+normalize_mode = "peak"
+normalize_target_db = -0.5
+
+[riff]
+canonical_pcm_only = true
+strip_extra_chunks = true
+preserve_smpl_loop = true
+preserve_cue_markers = false
+
+[filesystem]
+ascii_only = true
+max_filename_len = 64
+max_path_depth = 6
+output_subdir = "ROLAND/GROOVEBOX/SAMPLE"
+
+[limits]
+max_file_size_mb = 64
+max_duration_secs = 360.0
+total_ram_budget_mb = 64

@@ -1,0 +1,35 @@
+id = "archival-wav-24"
+name = "Archival Master (48 kHz / 24-bit WAV)"
+category = "software"
+description = "High-headroom 48 kHz / 24-bit canonical PCM WAV for long-term master library collation with loop metadata intact."
+
+[audio]
+target_sample_rate = 48000
+allowed_sample_rates = [44100, 48000, 88200, 96000]
+bit_depth = 24
+allowed_bit_depths = [24]
+channel_mode = "preserve"
+dither = "none"
+remove_dc_offset = false
+trim_silence = false
+silence_threshold_db = -72.0
+fade_ms = 0.0
+normalize_mode = "none"
+normalize_target_db = -0.1
+
+[riff]
+canonical_pcm_only = true
+strip_extra_chunks = false
+preserve_smpl_loop = true
+preserve_cue_markers = true
+
+[filesystem]
+ascii_only = false
+max_filename_len = 220
+max_path_depth = 16
+output_subdir = ""
+
+[limits]
+max_file_size_mb = 4096
+max_duration_secs = 0.0
+total_ram_budget_mb = 0

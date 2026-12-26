@@ -1,0 +1,9 @@
+/target
+Cargo.lock.bak
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
+Thumbs.db
+*.swp
+*~

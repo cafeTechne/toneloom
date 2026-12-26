@@ -1,0 +1,35 @@
+id = "wav-441-16"
+name = "Standard 44.1 kHz / 16-bit PCM WAV"
+category = "software"
+description = "Canonical 44.1 kHz, 16-bit signed integer PCM WAV with TPDF dithering and clean RIFF headers (classic to441 upgrade)."
+
+[audio]
+target_sample_rate = 44100
+allowed_sample_rates = [44100]
+bit_depth = 16
+allowed_bit_depths = [16]
+channel_mode = "preserve"
+dither = "tpdf"
+remove_dc_offset = true
+trim_silence = false
+silence_threshold_db = -60.0
+fade_ms = 2.0
+normalize_mode = "peak"
+normalize_target_db = -0.3
+
+[riff]
+canonical_pcm_only = true
+strip_extra_chunks = true
+preserve_smpl_loop = true
+preserve_cue_markers = true
+
+[filesystem]
+ascii_only = false
+max_filename_len = 200
+max_path_depth = 16
+output_subdir = ""
+
+[limits]
+max_file_size_mb = 2048
+max_duration_secs = 0.0
+total_ram_budget_mb = 0

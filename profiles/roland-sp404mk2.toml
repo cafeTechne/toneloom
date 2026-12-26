@@ -1,0 +1,35 @@
+id = "roland-sp404mk2"
+name = "Roland SP-404MKII"
+category = "hardware"
+description = "Roland SP-404MKII: 48 kHz, 16-bit canonical PCM WAV, clean RIFF headers, ASCII filenames, /IMPORT SD card layout."
+
+[audio]
+target_sample_rate = 48000
+allowed_sample_rates = [48000]
+bit_depth = 16
+allowed_bit_depths = [16, 24]
+channel_mode = "preserve"
+dither = "tpdf"
+remove_dc_offset = true
+trim_silence = false
+silence_threshold_db = -60.0
+fade_ms = 1.5
+normalize_mode = "lufs"
+normalize_target_db = -14.0
+
+[riff]
+canonical_pcm_only = true
+strip_extra_chunks = true
+preserve_smpl_loop = true
+preserve_cue_markers = false
+
+[filesystem]
+ascii_only = true
+max_filename_len = 64
+max_path_depth = 6
+output_subdir = "IMPORT"
+
+[limits]
+max_file_size_mb = 180
+max_duration_secs = 960.0
+total_ram_budget_mb = 0
