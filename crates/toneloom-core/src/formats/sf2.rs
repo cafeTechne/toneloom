@@ -464,7 +464,7 @@ pub fn extract_sf2(path: &Path, out_dir: &Path, write_sfz: bool) -> Result<Sf2Ex
         let sfz_name = sanitize_filename(&parsed.info.name, true, 64);
         let p = out_dir.join(format!("{sfz_name}.sfz"));
         let mut content = format!(
-            "// Exported by Toneloom from {}\n<global>\n\n",
+            "// Exported by toneloom from {}\n<global>\n\n",
             parsed.info.name
         );
         for r in sfz_regions {

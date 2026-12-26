@@ -1,4 +1,4 @@
-# Toneloom Roadmap
+# toneloom Roadmap
 
 ## Phase 1 — Core DSP Engine, Surgical RIFF & Profiles *(Completed)*
 - [x] Cargo workspace scaffold (`toneloom-core`, `toneloom-cli`, `toneloom-gui`)

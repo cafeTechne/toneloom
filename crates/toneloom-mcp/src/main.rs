@@ -11,7 +11,7 @@ use protocol::{ServerContext, run_stdio_loop};
 #[command(
     name = "toneloom-mcp",
     version,
-    about = "Model Context Protocol (MCP) stdio server for Toneloom"
+    about = "Model Context Protocol (MCP) stdio server for toneloom"
 )]
 struct Args {
     /// Default SQLite catalog database path used when a tool call omits `db_path`

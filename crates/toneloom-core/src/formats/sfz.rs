@@ -229,7 +229,7 @@ pub fn bundle_sfz(
     let mut samples_missing = 0usize;
 
     let mut out_sfz_text = format!(
-        "// Bundled by Toneloom from {}\n",
+        "// Bundled by toneloom from {}\n",
         sfz_path
             .file_name()
             .unwrap_or_default()

@@ -872,7 +872,7 @@ pub fn score_from_midi_bytes(
 
     Ok(Score {
         title: title.to_string(),
-        subtitle: Some("Transcribed by Toneloom".into()),
+        subtitle: Some("Transcribed by toneloom".into()),
         bpm,
         time_signature: time_sig,
         key_signature,
@@ -965,7 +965,7 @@ pub fn render_musicxml(score: &Score) -> String {
         "  <work><work-title>{}</work-title></work>",
         xml_escape(&score.title)
     );
-    xml.push_str("  <identification><encoding><software>Toneloom</software></encoding></identification>\n");
+    xml.push_str("  <identification><encoding><software>toneloom</software></encoding></identification>\n");
     xml.push_str("  <part-list>\n");
     for p in &score.parts {
         let _ = writeln!(xml, "    <score-part id=\"{}\">", xml_escape(&p.id));
@@ -1079,7 +1079,7 @@ pub fn render_lilypond(score: &Score) -> String {
     if let Some(ref sub) = score.subtitle {
         let _ = writeln!(ly, "  subtitle = \"{}\"", sub.replace('"', "\\\""));
     }
-    ly.push_str("  tagline = \"Engraved via Toneloom\"\n");
+    ly.push_str("  tagline = \"Engraved via toneloom\"\n");
     ly.push_str("}\n\n\\score {\n  <<\n");
 
     for part in &score.parts {

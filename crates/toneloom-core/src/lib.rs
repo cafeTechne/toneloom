@@ -1,4 +1,4 @@
-//! Toneloom core library: pure-Rust DSP, surgical RIFF/WAV I/O, target profiles,
+//! toneloom core library: pure-Rust DSP, surgical RIFF/WAV I/O, target profiles,
 //! audio catalog & collation, and Ableton / SF2 / SFZ / MIDI bridges.
 
 pub mod catalog;

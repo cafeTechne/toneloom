@@ -12,7 +12,7 @@ version = "0.1.0"
 edition = "2024"
 license = "MIT"
 authors = ["cafeTechne"]
-repository = "https://github.com/cafeTechne/to441"
+repository = "https://github.com/cafeTechne/toneloom"
 
 [workspace.dependencies]
 anyhow = "1"

@@ -1,4 +1,4 @@
-//! Toneloom Studio `egui` application with 4 workspaces:
+//! toneloom Studio `egui` application with 4 workspaces:
 //! 1. Library & Waveform Inspector
 //! 2. Preflight & Batch Converter
 //! 3. Collate to Drive
@@ -177,7 +177,7 @@ impl ToneloomApp {
             ableton_export_report: None,
             rack_samples_dir: String::new(),
             rack_out_adg: String::new(),
-            rack_name: "Toneloom Kit".into(),
+            rack_name: "toneloom Kit".into(),
             rack_start_note: 36,
             rack_report: None,
             sheet_input: String::new(),
@@ -410,7 +410,7 @@ impl ToneloomApp {
             .frame(egui::Frame::new().fill(BG_PANEL).inner_margin(14.0))
             .show(ctx, |ui| {
                 ui.label(
-                    RichText::new("TONELOOM")
+                    RichText::new("toneloom")
                         .size(20.0)
                         .strong()
                         .color(ACCENT_TEAL),
@@ -1357,7 +1357,7 @@ impl ToneloomApp {
                     ui.add(egui::TextEdit::singleline(&mut self.rack_out_adg).desired_width(280.0));
                     if ui.button("Save As").clicked()
                         && let Some(f) = rfd::FileDialog::new()
-                            .set_file_name("ToneloomKit.adg")
+                            .set_file_name("toneloom-kit.adg")
                             .save_file()
                     {
                         self.rack_out_adg = f.to_string_lossy().to_string();

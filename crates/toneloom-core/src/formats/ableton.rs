@@ -434,7 +434,7 @@ pub fn export_ableton_samples(
             .and_then(|s| s.to_str())
             .unwrap_or("ableton_kit");
         let p = out_dir.join(format!("{}.sfz", sanitize_filename(stem, true, 64)));
-        let mut content = String::from("// Exported from Ableton Live by Toneloom\n<global>\n\n");
+        let mut content = String::from("// Exported from Ableton Live by toneloom\n<global>\n\n");
         for l in sfz_lines {
             content.push_str(&l);
             content.push('\n');
@@ -504,7 +504,7 @@ pub fn build_ableton_drum_rack_from_files(
 
     let mut xml = String::new();
     xml.push_str("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n");
-    xml.push_str("<Ableton MajorVersion=\"5\" MinorVersion=\"11.0_433\" SchemaChangeCount=\"3\" Creator=\"Toneloom 0.1\" Revision=\"\">\n");
+    xml.push_str("<Ableton MajorVersion=\"5\" MinorVersion=\"11.0_433\" SchemaChangeCount=\"3\" Creator=\"toneloom 0.1\" Revision=\"\">\n");
     xml.push_str("  <GroupDevicePreset>\n");
     xml.push_str("    <OverwriteProtectionNumber Value=\"2816\" />\n");
     xml.push_str("    <Device>\n");
@@ -852,7 +852,7 @@ pub fn decompose_ableton_to_sheets(
     let full_score = if include_full_score {
         let score = score_from_named_tracks(
             &format!("{project_title} — Full Score"),
-            Some("Decomposed from Ableton Live by Toneloom"),
+            Some("Decomposed from Ableton Live by toneloom"),
             insp.bpm,
             insp.time_signature,
             &track_timelines,
@@ -871,7 +871,7 @@ pub fn decompose_ableton_to_sheets(
             let clip_title = format!("{project_title} — {trk}: {}", clip.name);
             let score = score_from_named_tracks(
                 &clip_title,
-                Some("Decomposed from Ableton Live clip by Toneloom"),
+                Some("Decomposed from Ableton Live clip by toneloom"),
                 insp.bpm,
                 insp.time_signature,
                 &[(trk.to_string(), clip.notes.clone())],
@@ -890,7 +890,7 @@ pub fn decompose_ableton_to_sheets(
             let part_title = format!("{project_title} — {trk_name}");
             let score = score_from_named_tracks(
                 &part_title,
-                Some("Decomposed from Ableton Live track by Toneloom"),
+                Some("Decomposed from Ableton Live track by toneloom"),
                 insp.bpm,
                 insp.time_signature,
                 &[(trk_name.clone(), notes.clone())],
@@ -996,7 +996,7 @@ pub fn build_minimal_ableton_set_with_midi_bytes(
 
     let mut xml = String::new();
     xml.push_str("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n");
-    xml.push_str("<Ableton MajorVersion=\"5\" MinorVersion=\"12.0_12000\" Creator=\"Toneloom Test\">\n");
+    xml.push_str("<Ableton MajorVersion=\"5\" MinorVersion=\"12.0_12000\" Creator=\"toneloom Test\">\n");
     xml.push_str("  <LiveSet>\n");
     xml.push_str("    <MainTrack>\n");
     xml.push_str("      <DeviceChain><Mixer><Tempo><Manual Value=\"");

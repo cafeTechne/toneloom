@@ -1,4 +1,4 @@
-//! Studio dark theme configuration for Toneloom's `egui` interface.
+//! Studio dark theme configuration for toneloom's `egui` interface.
 
 use egui::{Color32, CornerRadius, Margin, Stroke, Style, Visuals};
 

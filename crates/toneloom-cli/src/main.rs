@@ -85,7 +85,7 @@ enum Commands {
         #[arg(long)]
         target_db: Option<f64>,
     },
-    /// Scan one or more folders/drives into a SQLite Toneloom catalog
+    /// Scan one or more folders/drives into a SQLite toneloom catalog
     Scan {
         /// Path to the SQLite catalog database
         #[arg(long, default_value = "toneloom.db")]
@@ -94,7 +94,7 @@ enum Commands {
         #[arg(required = true)]
         roots: Vec<PathBuf>,
     },
-    /// Search assets indexed in a Toneloom catalog
+    /// Search assets indexed in a toneloom catalog
     Search {
         /// Path to the SQLite catalog database
         #[arg(long, default_value = "toneloom.db")]
@@ -305,7 +305,7 @@ enum AbletonAction {
         #[arg(short, long)]
         out: PathBuf,
         /// Display name of the Drum Rack
-        #[arg(long, default_value = "Toneloom Kit")]
+        #[arg(long, default_value = "toneloom Kit")]
         name: String,
         /// Starting MIDI note (default 36 = C1)
         #[arg(long, default_value_t = 36)]

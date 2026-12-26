@@ -12,7 +12,7 @@ use crate::tools::{dispatch_tool, tool_definitions};
 const SUPPORTED_PROTOCOL_VERSIONS: &[&str] = &["2025-03-26", "2024-11-05"];
 
 const SERVER_INSTRUCTIONS: &str = "\
-Toneloom is a local pure-Rust audio library unifier, mastering-grade converter, preflight linter, \
+toneloom is a local pure-Rust audio library unifier, mastering-grade converter, preflight linter, \
 and Ableton Live / SF2 / SFZ / MIDI bridge.\n\
 Typical agent workflows:\n\
 1. Scan scattered drives/folders into a catalog with `scan_library`, inspect totals via `catalog_stats`, \
@@ -200,7 +200,7 @@ fn handle_request(
             let mut resources = vec![json!({
                 "uri": "toneloom://profiles",
                 "name": "All Built-in Target Profiles",
-                "description": "JSON summary of every built-in Toneloom software & hardware target profile",
+                "description": "JSON summary of every built-in toneloom software & hardware target profile",
                 "mimeType": "application/json"
             })];
             for p in builtin_profiles() {

@@ -186,7 +186,7 @@ pub fn build_sample_chain(
             .file_name()
             .unwrap_or_default()
             .to_string_lossy();
-        let mut content = format!("// Toneloom Sample Chain ({} slices)\n<global>\n\n", slices.len());
+        let mut content = format!("// toneloom Sample Chain ({} slices)\n<global>\n\n", slices.len());
         for s in &slices {
             let key = 36u32.saturating_add(s.index as u32).min(127);
             content.push_str(&format!(

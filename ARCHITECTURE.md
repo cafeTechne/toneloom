@@ -1,6 +1,6 @@
-# Toneloom Architecture
+# toneloom Architecture
 
-Toneloom is structured as a pure-Rust Cargo workspace with strict separation between the headless engine (`toneloom-core`) and frontends (`toneloom-cli`, `toneloom-gui`, and the upcoming `toneloom-mcp`).
+toneloom is structured as a pure-Rust Cargo workspace with strict separation between the headless engine (`toneloom-core`) and frontends (`toneloom-cli`, `toneloom-gui`, and the upcoming `toneloom-mcp`).
 
 ## Workspace Crates
 

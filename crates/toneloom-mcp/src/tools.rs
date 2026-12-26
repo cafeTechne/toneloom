@@ -86,7 +86,7 @@ pub fn tool_definitions() -> Vec<Value> {
     vec![
         json!({
             "name": "list_profiles",
-            "description": "List all built-in Toneloom target profiles (software DAW/archival & hardware samplers) with their audio, RIFF, filename, and RAM specifications.",
+            "description": "List all built-in toneloom target profiles (software DAW/archival & hardware samplers) with their audio, RIFF, filename, and RAM specifications.",
             "inputSchema": {
                 "type": "object",
                 "properties": {},
@@ -145,7 +145,7 @@ pub fn tool_definitions() -> Vec<Value> {
         }),
         json!({
             "name": "scan_library",
-            "description": "Recursively scan one or more scattered folders/drives into a SQLite Toneloom catalog, indexing Audio, MIDI, SF2/SF3, SFZ, and Ableton (.als/.adg/.adv/.alc) assets with local DSP analysis and transcode-resilient audio-content fingerprints.",
+            "description": "Recursively scan one or more scattered folders/drives into a SQLite toneloom catalog, indexing Audio, MIDI, SF2/SF3, SFZ, and Ableton (.als/.adg/.adv/.alc) assets with local DSP analysis and transcode-resilient audio-content fingerprints.",
             "inputSchema": {
                 "type": "object",
                 "properties": {
@@ -164,7 +164,7 @@ pub fn tool_definitions() -> Vec<Value> {
         }),
         json!({
             "name": "catalog_stats",
-            "description": "Return summary statistics for a Toneloom SQLite catalog: total assets, total size, breakdown by asset kind, duplicate group count, and reclaimable bytes.",
+            "description": "Return summary statistics for a toneloom SQLite catalog: total assets, total size, breakdown by asset kind, duplicate group count, and reclaimable bytes.",
             "inputSchema": {
                 "type": "object",
                 "properties": {
@@ -176,7 +176,7 @@ pub fn tool_definitions() -> Vec<Value> {
         }),
         json!({
             "name": "search_library",
-            "description": "Search and filter indexed assets in a Toneloom catalog by substring, asset kind, audio role (one_shot/loop/stem/long_form), sound character (percussive/tonal/noise_or_fx), musical pitch/note, duration range, or duplicates-only.",
+            "description": "Search and filter indexed assets in a toneloom catalog by substring, asset kind, audio role (one_shot/loop/stem/long_form), sound character (percussive/tonal/noise_or_fx), musical pitch/note, duration range, or duplicates-only.",
             "inputSchema": {
                 "type": "object",
                 "properties": {
@@ -231,7 +231,7 @@ pub fn tool_definitions() -> Vec<Value> {
         }),
         json!({
             "name": "execute_collation",
-            "description": "Execute a non-destructive copy-first collation from the Toneloom catalog onto a destination drive, writing toneloom-manifest.json. Never deletes or modifies source files.",
+            "description": "Execute a non-destructive copy-first collation from the toneloom catalog onto a destination drive, writing toneloom-manifest.json. Never deletes or modifies source files.",
             "inputSchema": {
                 "type": "object",
                 "properties": {
@@ -311,7 +311,7 @@ pub fn tool_definitions() -> Vec<Value> {
                         "description": "Explicit ordered list of audio sample file paths to place on pads (mutually exclusive with input_dir)."
                     },
                     "output_adg": { "type": "string", "description": "Destination .adg file path." },
-                    "rack_name": { "type": "string", "default": "Toneloom Kit" },
+                    "rack_name": { "type": "string", "default": "toneloom Kit" },
                     "start_midi_note": { "type": "integer", "default": 36, "minimum": 0, "maximum": 127 }
                 },
                 "required": ["output_adg"],
@@ -835,7 +835,7 @@ pub fn dispatch_tool(name: &str, args: Value, ctx: &ServerContext) -> Result<Val
 
         "ableton_build_drum_rack" => {
             let output_adg = Path::new(req_str(&args, "output_adg")?);
-            let rack_name = opt_str(&args, "rack_name").unwrap_or("Toneloom Kit");
+            let rack_name = opt_str(&args, "rack_name").unwrap_or("toneloom Kit");
             let start_midi_note = args
                 .get("start_midi_note")
                 .and_then(Value::as_u64)
