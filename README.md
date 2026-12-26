@@ -1,6 +1,5 @@
 # toneloom
 
-[![Rust](https://img.shields.io/badge/rust-100%25-orange?logo=rust)](https://www.rust-lang.org/)
 [![MCP Server](https://img.shields.io/badge/MCP-19%20tools-22d3ee)](crates/toneloom-mcp)
 [![License: MIT](https://img.shields.io/badge/license-MIT-10b981.svg)](https://opensource.org/licenses/MIT)
 
